@@ -9,17 +9,7 @@
     {% assign authors = paper.authors | split: ', ' %}
     {% assign byline = paper.authors %}
     {% if authors.size > 5 %}
-      {% if group == 'lead' %}
-        {% assign byline = authors | slice: 0, 3 | join: ', ' | append: ', et al.' %}
-      {% else %}
-        {% for author in authors %}
-          {% if author contains '**' %}
-            {% capture position %}{% case page.lang %}{% when 'ja' %}第{{ forloop.index }}著者{% when 'it' %}{{ forloop.index }}º autore{% else %}author #{{ forloop.index }}{% endcase %}{% endcapture %}
-            {% capture byline %}{{ authors.first }} et al. ({{ author }}, {{ position }}){% endcapture %}
-            {% break %}
-          {% endif %}
-        {% endfor %}
-      {% endif %}
+      {% assign byline = authors | slice: 0, 5 | join: ', ' | append: ', et al.' %}
     {% endif %}
     {{ byline | markdownify | remove: '<p>' | remove: '</p>' }}<br>
     {{ paper.citation | escape }}
