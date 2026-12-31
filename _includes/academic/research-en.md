@@ -13,6 +13,9 @@ Furthermore, we have begun applying this method to other objects. Using data fro
 **Paper:** [Yoshida et al., 2025, ApJL, 984, L19](https://iopscience.iop.org/article/10.3847/2041-8213/adc42f)<br>
 **More details on the exoALMA project:** [exoALMA Gives Astronomers a New Look at How Planets are Formed: Beyond Planet Hunting, This Survey will Reveal the Mechanics behind Planet Forming Discs](https://alma-telescope.jp/en/news/press/exoalma-202504.html)
 
+By combining a large number of archival ALMA observations, we were able to carry out a similar analysis of the disk around HD 169142. Our results suggest that some relatively old disks still contain large amounts of gas.<br>
+**Paper:** [Yoshida et al., 2026, A&A, accepted](https://arxiv.org/abs/2612.24344)
+
 In addition, the edges, or wings, of emission lines produced by pressure broadening directly trace the disk midplane region.
 By making effective use of this property, it becomes possible to directly estimate the disk midplane temperature, which has been difficult to achieve until now. Once the temperature is estimated, it is also possible to gain insight into the properties of dust.
 We estimated the midplane temperature of the TW Hya disk and, by comparing it with dust emission, placed constraints on dust sizes and compositions.<br>

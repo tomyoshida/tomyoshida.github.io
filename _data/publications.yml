@@ -1,3 +1,14 @@
+- title: Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings
+  url: https://arxiv.org/abs/2612.24344
+  authors: '**Tomohiro C. Yoshida**, Hideko Nomura, Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro,
+    Myriam Benisty, Alice S. Booth, Gianni Cataldi, Pietro Curone, Ian Czekala, Stefano Facchini, Daniele Fasano,
+    Kenji Furuya, Cassandra Hall, Iain Hammond, Andrés F. Izquierdo, Giuseppe Lodato, Cristiano Longarini,
+    Munetake Momose, Giovanni Rosotti, Jochen Stadler, Richard Teague, Takashi Tsukagoshi, David J. Wilner,
+    Andrew J. Winter'
+  citation: 2026, Astronomy & Astrophysics, accepted (arXiv:2612.24344)
+  year: 2026
+  group: lead
+
 - title: Direct Retrieval of Protoplanetary Disk Dust Properties Using Auto-differentiable Gaussian Processes and
     Their Application to the HD 169142 Disk
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1007..198Y/abstract
@@ -26,7 +37,13 @@
 
 - title: exoALMA. XIV. Gas Surface Densities in the RX J1604.3‑2130 A Disk from Pressure-broadened CO Line Wings
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..19Y/abstract
-  authors: '**Tomohiro C. Yoshida**, exoALMA collaboration'
+  authors: '**Tomohiro C. Yoshida**, Pietro Curone, Jochen Stadler, Stefano Facchini, Richard Teague,
+    Munetake Momose, Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Myriam Benisty,
+    Gianni Cataldi, Daniele Fasano, Mario Flock, Misato Fukagawa, Maria Galloway-Sprietsma,
+    Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee, Andrés F. Izquierdo,
+    Kazuhiro Kanagawa, Geoffroy Lesur, Cristiano Longarini, Ryan A. Loomis, Ryuta Orihara,
+    Christophe Pinte, Daniel J. Price, Giovanni Rosotti, Hsi-Wei Yen, Gaylor Wafflard-Fernandez,
+    David J. Wilner, Andrew J. Winter, Lisa Wölfer, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L19
   year: 2025
   group: lead
@@ -80,21 +97,39 @@
 
 - title: exoALMA. XXIII. Estimating Disk and Planet Properties from Dust Morphologies with DBNets 2.0
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1000L..16R/abstract
-  authors: Alessandro Ruzza, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Alessandro Ruzza, Giuseppe Lodato, Giovanni Rosotti, Philip Armitage, Stefano Facchini,
+    Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Myriam Benisty, Pietro Curone,
+    Daniele Fasano, Cassandra Hall, Thomas Hilder, Andrés F. Izquierdo, Cristiano Longarini,
+    François Ménard, Christophe Pinte, Jochen Stadler, Richard Teague, Jason Terry,
+    David J. Wilner, Andrew J. Winter, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2026, The Astrophysical Journal Letters, 1000, L16
   year: 2026
   group: coauthor
 
 - title: 'exoALMA XXII: A Two-dimensional Atlas of Deviations from Keplerian Disks'
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1000L..15F/abstract
-  authors: Misato Fukagawa, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Misato Fukagawa, Andrés F. Izquierdo, Jochen Stadler, Lisa Wölfer, Maria Galloway-Sprietsma,
+    Ryuta Orihara, Masataka Aizawa, Munetake Momose, Daniele Fasano, Myriam Benisty,
+    Richard Teague, Stefano Facchini, Christophe Pinte, Sean M. Andrews, Jaehan Bae,
+    Marcelo Barraza-Alfaro, Gianni Cataldi, Pietro Curone, Ian Czekala, Mario Flock,
+    Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee, Jensen Lawrence,
+    Geoffroy Lesur, Giuseppe Lodato, Cristiano Longarini, Ryan A. Loomis, François Ménard,
+    Daniel J. Price, Giovanni Rosotti, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Gaylor Wafflard-Fernandez,
+    David J. Wilner, Andrew J. Winter, Brianna Zawadzki'
   citation: 2026, The Astrophysical Journal Letters, 1000, L15
   year: 2026
   group: coauthor
 
 - title: exoALMA. XXI. The Morphology and Dynamics of Vertical Flows
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1000L..14B/abstract
-  authors: Myriam Benisty, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Myriam Benisty, Andrés F. Izquierdo, Jochen Stadler, Maria Galloway-Sprietsma, Stefano Facchini,
+    Andrew J. Winter, Jaehan Bae, Misato Fukagawa, Richard Teague, Christophe Pinte,
+    Sean M. Andrews, Marcelo Barraza-Alfaro, Gianni Cataldi, Pietro Curone, Ian Czekala,
+    Daniele Fasano, Mario Flock, Himanshi Garg, Jane Huang, John D. Ilee,
+    Kazuhiro Kanagawa, Jensen Lawrence, Geoffroy Lesur, Giuseppe Lodato, Cristiano Longarini,
+    Ryan A. Loomis, François Ménard, Ryuta Orihara, Daniel J. Price, Giovanni Rosotti,
+    Gaylor Wafflard-Fernandez, David J. Wilner, Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2026, The Astrophysical Journal Letters, 1000, L14
   year: 2026
   group: coauthor
@@ -109,14 +144,28 @@
 
 - title: exoALMA. XIX. Confirmation of Non-thermal Line Broadening in the DM Tau Protoplanetary Disk
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ...997L..47H/abstract
-  authors: Caitlyn Hardiman, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Caitlyn Hardiman, Christophe Pinte, Daniel J. Price, Thomas Hilder, Iain Hammond,
+    Taïssa Danilovich, Sean M. Andrews, Richard Teague, Giovanni Rosotti, Mario Flock,
+    Gianni Cataldi, Jaehan Bae, Marcelo Barraza-Alfaro, Myriam Benisty, Nicolás Cuello,
+    Pietro Curone, Ian Czekala, Stefano Facchini, Daniele Fasano, Misato Fukagawa,
+    Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee,
+    Andres F. Izquierdo, Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Cristiano Longarini,
+    Ryan Loomis, Francois Menard, Ryuta Orihara, Jochen Stadler, Hsi-Wei Yen,
+    Gaylor Wafflard- Fernandez, David J. Wilner, Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2026, The Astrophysical Journal Letters, 997, L47
   year: 2026
   group: coauthor
 
 - title: exoALMA. XVIII. Interpreting large scale kinematic structures as moderate warping
   url: https://ui.adsabs.harvard.edu/abs/2025arXiv250711669W/abstract
-  authors: Andrew J. Winter, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Andrew J. Winter, Myriam Benisty, Andrés F. Izquierdo, Giuseppe Lodato, Richard Teague,
+    Carolin N. Kimmig, Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Nicolás Cuello,
+    Pietro Curone, Ian Czekala, Stefano Facchini, Daniele Fasano, Cassandra Hall,
+    Caitlyn Hardiman, Thomas Hilder, John D. Ilee, Misato Fukagawa, Cristiano Longarini,
+    François Ménard, Ryuta Orihara, Christophe Pinte, Daniel J. Price, Giovanni Rosotti,
+    Jochen Stadler, David J. Wilner, Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 990, L10
   year: 2025
   group: coauthor
@@ -126,8 +175,7 @@
   authors: Francesco Zagaria, Haochang Jiang, Gianni Cataldi, Stefano Facchini, Myriam Benisty, Yuri Aikawa, Sean
     Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Pietro Curone, Ian Czekala, Daniele Fasano, Cassandra Hall, Iain
     Hammond, Jane Huang, John D. Ilee, Andrés F. Izquierdo, Jensen Lawrence, Giuseppe Lodato, François Ménard, Christophe
-    Pinte, Giovanni P. Rosotti, Jochen Stadler, Richard Teague, Leonardo Testi, David Wilner, Andrew Winter, and
-    Tomohiro Yoshida
+    Pinte, Giovanni P. Rosotti, Jochen Stadler, Richard Teague, Leonardo Testi, David Wilner, Andrew Winter, **Tomohiro Yoshida**
   citation: 2025, The Astrophysical Journal, 989, 30
   year: 2025
   group: coauthor
@@ -143,21 +191,39 @@
 
 - title: exoALMA. XVII. Characterizing the Gas Dynamics around Dust Asymmetries
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..22W/abstract
-  authors: Lisa Wölfer, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Lisa Wölfer, Marcelo Barraza-Alfaro, Richard Teague, Pietro Curone, Myriam Benisty,
+    Misato Fukagawa, Jaehan Bae, Gianni Cataldi, Ian Czekala, Stefano Facchini,
+    Daniele Fasano, Mario Flock, Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall,
+    Jane Huang, John D. Ilee, Andrés F. Izquierdo, Kazuhiro Kanagawa, Geoffroy Lesur,
+    Cristiano Longarini, Ryan A. Loomis, Francois Menard, Anika Nath, Ryuta Orihara,
+    Christophe Pinte, Daniel J. Price, Giovanni Rosotti, Jochen Stadler, Gaylor Wafflard-Fernandez,
+    Andrew J. Winter, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L22
   year: 2025
   group: coauthor
 
 - title: exoALMA. XVI. Predicting Signatures of Large-scale Turbulence in Protoplanetary Disks
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..21B/abstract
-  authors: Marcelo Barraza-Alfaro, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Marcelo Barraza-Alfaro, Mario Flock, William Béthune, Richard Teague, Jaehan Bae,
+    Myriam Benisty, Gianni Cataldi, Pietro Curone, Ian Czekala, Stefano Facchini,
+    Daniele Fasano, Misato Fukagawa, Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall,
+    Jane Huang, John D. Ilee, Andrés F. Izquierdo, Kazuhiro Kanagawa, Eric W. Koch,
+    Geoffroy Lesur, Cristiano Longarini, Ryan A. Loomis, Ryuta Orihara, Christophe Pinte,
+    Daniel J. Price, Giovanni Rosotti, Jochen Stadler, Gaylor Wafflard-Fernandez, Andrew J. Winter,
+    Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L21
   year: 2025
   group: coauthor
 
 - title: exoALMA. XV. Interpreting the Height of CO Emission Layer
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..20R/abstract
-  authors: Giovanni P. Rosotti, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Giovanni P. Rosotti, Cristiano Longarini, Teresa Paneque-Carreño, Gianni Cataldi, Maria Galloway-Sprietsma,
+    Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Myriam Benisty, Pietro Curone,
+    Ian Czekala, Stefano Facchini, Daniele Fasano, Mario Flock, Misato Fukagawa,
+    Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee, Andrés F. Izquierdo,
+    Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Ryan A. Loomis, Ryuta Orihara,
+    Christophe Pinte, Daniel J. Price, Jochen Stadler, Richard Teague, Gaylor Wafflard- Fernandez,
+    Andrew J. Winter, Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L20
   year: 2025
   group: coauthor
@@ -165,14 +231,29 @@
 - title: 'exoALMA. XIII. Gas Masses from N2H+ and C18O: A Comparison of Measurement Techniques for Protoplanetary
     Gas Disk Masses'
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..18T/abstract
-  authors: Leon Trapman,  ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Leon Trapman, Cristiano Longarini, Giovanni P. Rosotti, Sean M. Andrews, Jaehan Bae,
+    Marcelo Barraza-Alfaro, Myriam Benisty, Gianni Cataldi, Pietro Curone, Ian Czekala,
+    Stefano Facchini, Daniele Fasano, Mario Flock, Misato Fukagawa, Maria Galloway-Sprietsma,
+    Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee, Andres F. Izquierdo,
+    Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Ryan A. Loomis, Ryuta Orihara,
+    Teresa Paneque-Carreno, Christophe Pinte, Daniel Price, Jochen Stadler, Richard Teague,
+    Sierk van Terwisga, Leonardo Testi, Hsi-Wei Yen, Gaylor Wafflard-Fernandez, David J. Wilner,
+    Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**, Brianna Zawadzki, Ke Zhang'
   citation: 2025, The Astrophysical Journal Letters, 984, L18
   year: 2025
   group: coauthor
 
 - title: exoALMA. XII. Weighing and Sizing exoALMA Disks with Rotation Curve Modelling
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..17L/abstract
-  authors: Cristiano Longarini, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Cristiano Longarini, Giuseppe Lodato, Giovanni Rosotti, Sean Andrews, Andrew Winter,
+    Jochen Stadler, Andrés Izquierdo, Maria Galloway-Sprietsma, Stefano Facchini, Pietro Curone,
+    Myriam Benisty, Richard Teague, Jaehan Bae, Marcelo Barraza-Alfaro, Gianni Cataldi,
+    Ian Czekala, Nicolás Cuello, Daniele Fasano, Mario Flock, Misato Fukagawa,
+    Himanshi Garg, Cassandra Hall, Iain Hammond, Caitlyn Hardiman, Thomas Hilder,
+    Jane Huang, John D. Ilee, Andrea Isella, Kazuhiro Kanagawa, Geoffroy Lesur,
+    Ryan A. Loomis, Francois Ménard, Ryuta Orihara, Christophe Pinte, Daniel Price,
+    Leonardo Testi, Gaylor Wafflard- Fernandez, Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L17
   year: 2025
   group: coauthor
@@ -180,7 +261,16 @@
 - title: 'exoALMA. XI. ALMA Observations and Hydrodynamic Models of LkCa 15: Implications for Planetary Mass Companions
     in the Dust Continuum Cavity'
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..16G/abstract
-  authors: Charles H. Gardner,  ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Charles H. Gardner, Andrea Isella, Hui Li, Shengtai Li, Jaehan Bae,
+    Marcelo Barraza-Alfaro, Myriam Benisty, Gianni Cataldi, Pietro Curone, Josh A. Eisner,
+    Stefano Facchini, Daniele Fasano, Mario Flock, Katherine B. Follette, Misato Fukagawa,
+    Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall, Jane Huang, John D. Ilee,
+    Michael J. Ireland, Andrés F. Izquierdo, Christopher M. Johns-Krull, Kazuhiro Kanagawa, Adam L. Kraus,
+    Geoffroy Lesur, Shangfei Liu, Cristiano Longarini, Ryan A. Loomis, Francois Menard,
+    Ryuta Orihara, Christophe Pinte, Daniel Price, Luca Ricci, Giovanni Rosotti,
+    Steph Sallum, Jochen Stadler, Richard Teague, Gaylor Wafflard-Fernandez, David J. Wilner,
+    Andrew J. Winter, Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Brianna Zawadzki,
+    Zhaohuan Zhu'
   citation: 2025, The Astrophysical Journal Letters, 984, L16
   year: 2025
   group: coauthor
@@ -188,28 +278,54 @@
 - title: exoALMA. X. Channel Maps Reveal Complex 12CO Abundance Distributions and a Variety of Kinematic Structures
     with Evidence for Embedded Planets
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..15P/abstract
-  authors: Christophe Pinte, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Christophe Pinte, John D. Ilee, Jane Huang, Myriam Benisty, Stefano Facchini,
+    Misato Fukagawa, Richard Teague, Jaehan Bae, Marcelo Barraza-Alfaro, Gianni Cataldi,
+    Nicolás Cuello, Pietro Curone, Ian Czekala, Daniele Fasano, Mario Flock,
+    Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall, Iain Hammond, Caitlyn Hardiman,
+    Thomas Hilder, Andrés F. Izquierdo, Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato,
+    Cristiano Longarini, Ryan A. Loomis, Frédéric Masset, Francois Menard, Ryuta Orihara,
+    Daniel J. Price, Giovanni Rosotti, Jochen Stadler, Hsi-Wei Yen, Gaylor Wafflard-Fernandez,
+    David J. Wilner, Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L15
   year: 2025
   group: coauthor
 
 - title: exoALMA. IX. Regularized Maximum Likelihood Imaging of Non-Keplerian Features
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..14Z/abstract
-  authors: Brianna Zawadzki, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Brianna Zawadzki, Ian Czekala, Maria Galloway-Sprietsma, Jaehan Bae, Marcelo Barraza-Alfaro,
+    Myriam Benisty, Gianni Cataldi, Pietro Curone, Stefano Facchini, Daniele Fasano,
+    Mario Flock, Misato Fukagawa, Himanshi Garg, Cassandra Hall, Thomas Hilder,
+    Jane Huang, John D. Ilee, Andrea Isella, Andrés F. Izquierdo, Kazuhiro Kanagawa,
+    Geoffroy Lesur, Cristiano Longarini, Ryan A. Loomis, Ryuta Orihara, Christophe Pinte,
+    Daniel J. Price, Giovanni Rosotti, Jochen Stadler, Richard Teague, Hsi-Wei Yen,
+    Gaylor Wafflard-Fernandez, David J. Wilner, Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**'
   citation: 2025, The Astrophysical Journal Letters, 984, L14
   year: 2025
   group: coauthor
 
 - title: exoALMA. VIII. Probabilistic Moment Maps and Data Products Using Nonparametric Linear Models
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..13H/abstract
-  authors: Thomas Hilder, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Thomas Hilder, Andrew R. Casey, Daniel J. Price, Christophe Pinte, Andrés F. Izquierdo,
+    Caitlyn Hardiman, Jaehan Bae, Marcelo Barraza-Alfaro, Myriam Benisty, Gianni Cataldi,
+    Pietro Curone, Ian Czekala, Stefano Facchini, Daniele Fasano, Mario Flock,
+    Misato Fukagawa, Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall, Iain Hammond,
+    Jane Huang, John D. Ilee, Kazuhiro Kanagawa, Geoffroy Lesur, Cristiano Longarini,
+    Ryan Loomis, Ryuta Orihara, Giovanni Rosotti, Jochen Stadler, Richard Teague,
+    Hsi-Wei Yen, Gaylor Wafflard, Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L13
   year: 2025
   group: coauthor
 
 - title: exoALMA. VII. Benchmarking Hydrodynamics and Radiative Transfer Codes
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..12B/abstract
-  authors: Jaehan Bae, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Jaehan Bae, Mario Flock, Andrés Izquierdo, Kazuhiro Kanagawa, Tomohiro Ono,
+    Christophe Pinte, Daniel J. Price, Giovanni P. Rosotti, Gaylor Wafflard-Fernandez, Geoffroy Lesur,
+    ‪Frédéric Masset, Sean M. Andrews, Marcelo Barraza-Alfaro, Myriam Benisty, Gianni Cataldi,
+    Nicolás Cuello, Pietro Curone, Ian Czekala, Stefano Facchini, Daniele Fasano,
+    Maria Galloway-Sprietsma, Cassandra Hall, Iain Hammond, Jane Huang, Giuseppe Lodato,
+    Cristiano Longarini, Jochen Stadler, Richard Teague, David J. Wilner, Andrew J. Winter,
+    Lisa Wölfer, **Tomohiro C. Yoshida**'
   citation: 2025, The Astrophysical Journal Letters, 984, L12
   year: 2025
   group: coauthor
@@ -217,42 +333,84 @@
 - title: 'exoALMA. VI. Rotating under Pressure: Rotation Curves, Azimuthal Velocity Substructures, and Gas Pressure
     Variations'
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..11S/abstract
-  authors: Jochen Stadler, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Jochen Stadler, Myriam Benisty, Andrew J. Winter, Andrés F. Izquierdo, Cristiano Longarini,
+    Maria Galloway-Sprietsma, Pietro Curone, Sean M. Andrews, Jaehan Bae, Stefano Facchini,
+    Giovanni Rosotti, Richard Teague, Marcelo Barraza-Alfaro, Gianni Cataldi, Nicolás Cuello,
+    Ian Czekala, Daniele Fasano, Mario Flock, Misato Fukagawa, Himanshi Garg,
+    Cassandra Hall, Iain Hammond, Thomas Hilder, Jane Huang, John D. Ilee,
+    Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Ryan A. Loomis, Francois Menard,
+    Ryuta Orihara, Christophe Pinte, Daniel J. Price, Hsi-Wei Yen, Gaylor Wafflard-Fernandez,
+    David J. Wilner, Lisa Wölfer, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L11
   year: 2025
   group: coauthor
 
 - title: exoALMA. V. Gaseous Emission Surfaces and Temperature Structures
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L..10G/abstract
-  authors: Maria Galloway-Sprietsma, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Maria Galloway-Sprietsma, Jaehan Bae, Andrés F. Izquierdo, Jochen Stadler, Cristiano Longarini,
+    Richard Teague, Sean M. Andrews, Andrew J. Winter, Myriam Benisty, Stefano Facchini,
+    Giovanni Rosotti, Brianna Zawadzki, Christophe Pinte, Daniele Fasano, Marcelo Barraza-Alfaro,
+    Gianni Cataldi, Nicolás Cuello, Pietro Curone, Ian Czekala, Mario Flock,
+    Misato Fukagawa, Charles H. Gardner, Himanshi Garg, Cassandra Hall, Jane Huang,
+    John D. Ilee, Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Ryan A. Loomis,
+    Francois Menard, Ryuta Orihara, Daniel J. Price, Gaylor Wafflard-Fernandez, David J. Wilner,
+    Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**'
   citation: 2025, The Astrophysical Journal Letters, 984, L10
   year: 2025
   group: coauthor
 
 - title: exoALMA. IV. Substructures, Asymmetries, and the Faint Outer Disk in Continuum Emission
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L...9C/abstract
-  authors: Pietro Curone, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Pietro Curone, Stefano Facchini, Sean M. Andrews, Leonardo Testi, Myriam Benisty,
+    Ian Czekala, Jane Huang, John D. Ilee, Andrea Isella, Giuseppe Lodato,
+    Ryan A. Loomis, Jochen Stadler, Andrew J. Winter, Jaehan Bae, Marcelo Barraza-Alfaro,
+    Gianni Cataldi, Nicolás Cuello, Daniele Fasano, Mario Flock, Misato Fukagawa,
+    Maria Galloway-Sprietsma, Himanshi Garg, Cassandra Hall, Andrés F. Izquierdo, Kazuhiro Kanagawa,
+    Geoffroy Lesur, Cristiano Longarini, Francois Menard, Ryuta Orihara, Christophe Pinte,
+    Daniel J. Price, Giovanni Rosotti, Richard Teague, Gaylor Wafflard-Fernandez, David J. Wilner,
+    Lisa Wölfer, Hsi-Wei Yen, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L9
   year: 2025
   group: coauthor
 
 - title: exoALMA. III. Line-intensity Modeling and System Property Extraction from Protoplanetary Disks
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L...8I/abstract
-  authors: Andrés F. Izquierdo, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Andrés F. Izquierdo, Jochen Stadler, Maria Galloway-Sprietsma, Myriam Benisty, Christophe Pinte,
+    Jaehan Bae, Richard Teague, Stefano Facchini, Lisa Wölfer, Cristiano Longarini,
+    Pietro Curone, Sean M. Andrews, Marcelo Barraza-Alfaro, Gianni Cataldi, Nicolás Cuello,
+    Ian Czekala, Daniele Fasano, Mario Flock, Misato Fukagawa, Himanshi Garg,
+    Cassandra Hall, Iain Hammond, Thomas Hilder, Jane Huang, John D. Ilee,
+    Andrea Isella, Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato, Ryan A. Loomis,
+    Ryuta Orihara, Daniel J. Price, Giovanni Rosotti, Leonardo Testi, Hsi-Wei Yen,
+    Gaylor Wafflard-Fernandez, David J. Wilner, Andrew J. Winter, **Tomohiro C. Yoshida**, Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L8
   year: 2025
   group: coauthor
 
 - title: exoALMA. II. Data Calibration and Imaging Pipeline
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L...7L/abstract
-  authors: Ryan Loomis, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Ryan A. Loomis, Stefano Facchini, Myriam Benisty, Pietro Curone, John D. Ilee,
+    Gianni Cataldi, Hsi-Wei Yen, Richard Teague, Christophe Pinte, Jane Huang,
+    Himanshi Garg, Ryuta Orihara, Ian Czekala, Brianna Zawadzki, Sean M. Andrews,
+    David J. Wilner, Jaehan Bae, Marcelo Barraza-Alfaro, Daniele Fasano, Mario Flock,
+    Misato Fukagawa, Maria Galloway-Sprietsma, Andrés F. Izquierdo, Kazuhiro Kanagawa, Geoffroy Lesur,
+    Cristiano Longarini, Francois Menard, Daniel J. Price, Giovanni Rosotti, Jochen Stadler,
+    Gaylor Wafflard-Fernandez, Lisa Wölfer, **Tomohiro C. Yoshida**'
   citation: 2025, The Astrophysical Journal Letters, 984, L7
   year: 2025
   group: coauthor
 
 - title: exoALMA. I. Science Goals, Project Design, and Data Products
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...984L...6T/abstract
-  authors: Richard Teague, ..., **Tomohiro C. Yoshida**, exoALMA collaboration
+  authors: 'Richard Teague, Myriam Benisty, Stefano Facchini, Misato Fukagawa, Christophe Pinte,
+    Sean M. Andrews, Jaehan Bae, Marcelo Barraza-Alfaro, Gianni Cataldi, Nicolás Cuello,
+    Pietro Curone, Ian Czekala, Daniele Fasano, Mario Flock, Maria Galloway-Sprietsma,
+    Himanshi Garg, Cassandra Hall, Iain Hammond, Thomas Hilder, Jane Huang,
+    John D. Ilee, Andrés F. Izquierdo, Kazuhiro Kanagawa, Geoffroy Lesur, Giuseppe Lodato,
+    Cristiano Longarini, Ryan A. Loomis, Frédéric Masset, Francois Menard, Ryuta Orihara,
+    Daniel J. Price, Giovanni Rosotti, Jochen Stadler, Leonardo Testi, Hsi-Wei Yen,
+    Gaylor Wafflard-Fernandez, David J. Wilner, Andrew J. Winter, Lisa Wölfer, **Tomohiro C. Yoshida**,
+    Brianna Zawadzki'
   citation: 2025, The Astrophysical Journal Letters, 984, L6
   year: 2025
   group: coauthor

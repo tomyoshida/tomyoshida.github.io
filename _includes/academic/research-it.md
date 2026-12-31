@@ -12,6 +12,9 @@ Abbiamo poi applicato questo metodo ad altri oggetti. Con i dati del programma A
 
 **Articolo:** [Yoshida et al., 2025, ApJL, 984, L19](https://iopscience.iop.org/article/10.3847/2041-8213/adc42f). [Maggiori informazioni su exoALMA](https://alma-telescope.jp/en/news/press/exoalma-202504.html).
 
+Combinando numerose osservazioni dell’archivio di ALMA, abbiamo potuto condurre un’analisi analoga per il disco attorno a HD 169142. I nostri risultati suggeriscono che alcuni dischi relativamente vecchi contengano ancora grandi quantità di gas.<br>
+**Articolo:** [Yoshida et al., 2026, A&A, in corso di pubblicazione](https://arxiv.org/abs/2612.24344)
+
 Le ali delle righe prodotte dall’allargamento per pressione tracciano direttamente il piano mediano del disco. Questa proprietà permette di stimarne la temperatura, finora difficile da misurare, e quindi di ricavare informazioni sulla polvere. Abbiamo stimato la temperatura del piano mediano di TW Hya e, confrontandola con l’emissione della polvere, posto vincoli sulle dimensioni e sulla composizione dei grani.
 
 **Articolo:** [Yoshida et al., 2025, ApJ, 980, 50](https://iopscience.iop.org/article/10.3847/1538-4357/ad9f31/meta).

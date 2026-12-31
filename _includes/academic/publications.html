@@ -6,7 +6,22 @@
   {% assign papers = site.data.publications | where: 'group', group %}
   {% for paper in papers %}<div class="bibliography-entry" data-entry data-group="{{ paper.group }}">
     <strong>({{ forloop.rindex }})</strong> <a href="{{ paper.url | escape }}" lang="en">{{ paper.title }}</a><br>
-    {{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}<br>
+    {% assign authors = paper.authors | split: ', ' %}
+    {% assign byline = paper.authors %}
+    {% if authors.size > 5 %}
+      {% if group == 'lead' %}
+        {% assign byline = authors | slice: 0, 3 | join: ', ' | append: ', et al.' %}
+      {% else %}
+        {% for author in authors %}
+          {% if author contains '**' %}
+            {% capture position %}{% case page.lang %}{% when 'ja' %}第{{ forloop.index }}著者{% when 'it' %}{{ forloop.index }}º autore{% else %}author #{{ forloop.index }}{% endcase %}{% endcapture %}
+            {% capture byline %}{{ authors.first }} et al. ({{ author }}, {{ position }}){% endcapture %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endif %}
+    {{ byline | markdownify | remove: '<p>' | remove: '</p>' }}<br>
     {{ paper.citation | escape }}
   </div>{% endfor %}
 </section>{% endfor %}
