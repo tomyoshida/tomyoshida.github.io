@@ -8,6 +8,8 @@ en:
     talks: Talks
     cv: CV
   paper_note: Publication titles and author names are shown in their original form.
+  reviewed: Peer-reviewed papers
+  other: Other publications
   lead: Lead-author papers
   coauthor: Co-author papers
   all: All
@@ -52,6 +54,8 @@ ja:
     talks: 発表
     cv: 経歴
   paper_note: 論文名・著者名は原文で掲載しています。
+  reviewed: 査読つき論文
+  other: その他
   lead: 主著論文
   coauthor: 共著論文
   all: すべて
@@ -94,6 +98,8 @@ it:
     talks: Presentazioni
     cv: CV
   paper_note: I titoli degli articoli e i nomi degli autori sono riportati nella forma originale.
+  reviewed: Articoli sottoposti a revisione paritaria
+  other: Altre pubblicazioni
   lead: Articoli come primo autore
   coauthor: Articoli in collaborazione
   all: Tutti

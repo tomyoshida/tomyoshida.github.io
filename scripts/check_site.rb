@@ -17,7 +17,7 @@ end
   check(records.is_a?(Array) && !records.empty?, "#{kind}: empty data")
   records.each_with_index do |record, index|
     required.each { |key| check(record.key?(key) && !record[key].to_s.strip.empty?, "#{kind} #{index + 1}: missing #{key}") }
-    allowed = kind == 'publications' ? %w[lead coauthor] : %w[international domestic]
+    allowed = kind == 'publications' ? %w[lead coauthor other] : %w[international domestic]
     check(allowed.include?(record['group']), "#{kind}: invalid group")
     if kind == 'publications'
       check(record['url'].start_with?('https://'), 'publication URL must use HTTPS')
